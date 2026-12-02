@@ -1,0 +1,15 @@
+.header{
+  background-color: lightseagreen;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+.btn{
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+}
